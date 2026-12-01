@@ -77,3 +77,7 @@ Se non è la stessa in tutti, la regia lo dice in rosso appena si apre. Quando s
 ## Autore
 
 Francesco Loiudice
+
+## Licenza
+
+MIT: si può usare, modificare e ridistribuire liberamente, tenendo il nome dell'autore. Il testo è in [LICENSE](LICENSE).
