@@ -1,0 +1,31 @@
+# programmi esterni (troppo grandi per GitHub: si scaricano a parte)
+ffmpeg.exe
+ffprobe.exe
+pacchetti/
+
+# impostazioni, password e storia di questo PC
+regia_meteo.json
+copia_meteo.json
+scaricati.json
+registro_invii.jsonl
+*.ferma
+
+# log e file creati
+*.log
+*.log.1
+Meteo pronti/
+*.mxf
+*.mov
+*.mp4
+*.part
+*.tmp
+
+# client del fornitore: non fa parte del progetto pubblico
+client_meteo.py
+
+# sistema
+__pycache__/
+*.pyc
+.DS_Store
+._*
+Thumbs.db
